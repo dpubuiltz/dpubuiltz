@@ -19,7 +19,7 @@ I'm a second-year CSE (AI & ML) student in Visakhapatnam, India, building softwa
 An inventory manager with AI built into the everyday workflow.
 
 **[My portfolio](https://dpubuiltz.github.io)**<br>
-Hand-built HTML, CSS and JavaScript, with a skyline drawn by code.
+Made with HTML, CSS, JavaScript and AI-assisted development, with a skyline drawn by code.
 
 **DSA practice** (ongoing)<br>
 LeetCode, one pattern at a time, on the way to 100 problems.
