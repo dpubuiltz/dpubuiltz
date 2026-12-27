@@ -9,7 +9,7 @@
 
 I'm a second-year CSE (AI & ML) student in Visakhapatnam, India, building software where AI does a real job. I learn by building: pick an idea, break it, fix it, ship it.
 
-<a href="https://www.linkedin.com/in/gnanadeep-bale-389979449"><img src="assets/linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/dpubuiltz"><img src="assets/linkedin.svg" height="40" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/00_g.n.d.p_003/"><img src="assets/instagram.svg" height="40" alt="Instagram"></a>
 <a href="mailto:deepu200713@gmail.com"><img src="assets/email.svg" height="40" alt="Email"></a>
 
