@@ -13,7 +13,7 @@ I use Python, Claude Code, prompt engineering, the command line, JavaScript, MyS
 <a href="https://dpubuiltz.github.io"><img src="assets/website.svg" height="42" alt="Website"></a>
 <a href="https://www.linkedin.com/in/dpubuiltz"><img src="assets/linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/00_g.n.d.p_003/"><img src="assets/instagram.svg" height="42" alt="Instagram"></a>
-<a href="mailto:deepu200713@gmail.com"><img src="assets/email.svg" height="42" alt="Email"></a>
+<a href="mailto:dpubuilds@gmail.com"><img src="assets/email.svg" height="42" alt="Email"></a>
 </p>
 
 ## Built
