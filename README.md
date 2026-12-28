@@ -1,6 +1,6 @@
 <a href="https://dpubuiltz.github.io"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-  <img src="assets/banner.webp" width="100%" alt="Gnanadeep, written in glowing particles">
+  <img src="assets/banner.webp" width="100%" alt="Slow waves of fine white lines on charcoal">
 </picture></a>
 
 ## Hi, I'm Gnanadeep
