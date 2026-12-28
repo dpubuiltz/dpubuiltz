@@ -16,19 +16,31 @@ I use Python, Claude Code, prompt engineering, the command line, JavaScript, MyS
 <a href="mailto:deepu200713@gmail.com"><img src="assets/email.svg" height="42" alt="Email"></a>
 </p>
 
-## Now
+## Built
+
+### [LeetCode coach](https://github.com/dpubuiltz/leetcode-coach)
+
+Syncs the LeetCode problems I solve, then brings each one back just before I forget it. Python and MySQL.
+
+<a href="https://github.com/dpubuiltz/leetcode-coach"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/coach-still.webp">
+  <img src="assets/coach.webp" width="100%" alt="LeetCode coach planning today's reviews, shown with sample data">
+</picture></a>
+
+### [Algorithm visualiser](https://dpubuiltz.github.io/visualiser/)
+
+Six sorts, two searches and four graph algorithms, running one step at a time next to the Python behind them. JavaScript and WebGL2.
 
 <a href="https://dpubuiltz.github.io/visualiser/"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/visualiser-still.webp">
-  <img src="assets/visualiser.webp" width="100%" alt="Algorithm visualiser, live: quick sort running one step at a time">
+  <img src="assets/visualiser.webp" width="100%" alt="Algorithm visualiser running quick sort one step at a time">
 </picture></a>
 
-[Open the algorithm visualiser](https://dpubuiltz.github.io/visualiser/): six sorts, two searches and four graph algorithms, next to the Python behind them.
+## Always on
 
 <p>
-<img src="assets/card-year.webp" width="32.5%" alt="365 days of LeetCode, ongoing: one problem every day for a year">
-<a href="https://dpubuiltz.github.io"><img src="assets/card-land.webp" width="32.5%" alt="This website, live: a 3D particle portfolio"></a>
-<img src="assets/card-cards.webp" width="32.5%" alt="LeetCode coach, next up: brings back problems I struggled with just before I forget them">
+<img src="assets/card-year.webp" width="49%" alt="365 days of LeetCode, ongoing: one problem every day for a year">
+<a href="https://dpubuiltz.github.io"><img src="assets/card-land.webp" width="49%" alt="My website, live"></a>
 </p>
 
 ## Building next
