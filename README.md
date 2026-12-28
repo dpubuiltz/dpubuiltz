@@ -1,27 +1,46 @@
 <a href="https://dpubuiltz.github.io"><picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-small.svg">
-  <img src="assets/banner.svg" width="100%" alt="DpuBuiltz">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+  <img src="assets/banner.webp" width="100%" alt="Gnanadeep, written in glowing particles">
 </picture></a>
 
-<img src="assets/intro.svg" width="100%" alt="Hi, I'm Gnanadeep, a second-year CSE (AI & ML) student in Visakhapatnam. I build software where AI does a real job.">
+## Hi, I'm Gnanadeep
 
-<p align="center">
+I'm a second-year CSE (AI & ML) student in Visakhapatnam. I learn by building, and I'm looking for a first internship.
+
+I use Python, Claude Code, prompt engineering, the command line, JavaScript, MySQL and Git.
+
+<p>
 <a href="https://dpubuiltz.github.io"><img src="assets/website.svg" height="42" alt="Website"></a>
 <a href="https://www.linkedin.com/in/dpubuiltz"><img src="assets/linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/00_g.n.d.p_003/"><img src="assets/instagram.svg" height="42" alt="Instagram"></a>
 <a href="mailto:deepu200713@gmail.com"><img src="assets/email.svg" height="42" alt="Email"></a>
 </p>
 
-<p align="center">
-<img src="assets/card-shelves.svg" width="49%" alt="AI Smart Inventory, in progress: an inventory manager with AI inside the everyday workflow">
-<a href="https://dpubuiltz.github.io"><img src="assets/card-city.svg" width="49%" alt="This portfolio, live: a city at dusk, drawn by code"></a>
-<img src="assets/card-tree.svg" width="49%" alt="DSA practice, ongoing: LeetCode, one pattern at a time">
-<a href="mailto:deepu200713@gmail.com"><img src="assets/card-crane.svg" width="49%" alt="Your internship project: plot available. I want to ship real features with a production team"></a>
+## Now
+
+<p>
+<img src="assets/card-crates.webp" width="49%" alt="AI Smart Inventory, in progress: an inventory manager with AI inside the everyday workflow">
+<img src="assets/card-year.webp" width="49%" alt="365 days of LeetCode, ongoing: one problem every day for a year">
+<a href="https://dpubuiltz.github.io"><img src="assets/card-land.webp" width="49%" alt="This website, live: a 3D particle portfolio"></a>
+<a href="mailto:deepu200713@gmail.com"><img src="assets/card-door.webp" width="49%" alt="Your internship project, open: I want to ship real features with a production team"></a>
 </p>
 
-<img src="assets/stack.svg" width="100%" alt="Python, prompt engineering, Claude Code, CLI, data structures, Git">
+## Building next
 
-### My year as a city
+Eight projects on my list, easiest first. [See the whole plan](https://dpubuiltz.github.io/#plan).
+
+<p>
+<img src="assets/plan-tree.webp" width="24%" alt="Algorithm visualiser: watch sorting, searching and graph algorithms run one step at a time">
+<img src="assets/plan-chart.webp" width="24%" alt="Stock forecaster: predicts the day each item runs out">
+<img src="assets/plan-digit.webp" width="24%" alt="Neural net from scratch: reads handwritten digits with no AI library">
+<img src="assets/plan-pages.webp" width="24%" alt="Ask my notes: answers from my lecture PDFs, with page numbers">
+<img src="assets/plan-code.webp" width="24%" alt="Code review buddy: points out the bug I missed before I commit">
+<img src="assets/plan-voice.webp" width="24%" alt="Voice tutor: explains a topic out loud, then quizzes me">
+<img src="assets/plan-hand.webp" width="24%" alt="Sign language reader: turns signs into letters through the webcam">
+<img src="assets/plan-globe.webp" width="24%" alt="Tiny search engine: crawls, indexes and ranks pages, in Rust">
+</p>
+
+## My year as a city
 
 Every week is a building, and every active day lights a window. It redraws itself each night.
 
