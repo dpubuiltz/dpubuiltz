@@ -26,9 +26,9 @@ I use Python, Claude Code, prompt engineering, the command line, JavaScript, MyS
 [Open the algorithm visualiser](https://dpubuiltz.github.io/visualiser/): six sorts, two searches and four graph algorithms, next to the Python behind them.
 
 <p>
-<img src="assets/card-crates.webp" width="32.5%" alt="AI Smart Inventory, in progress: an inventory manager with AI inside the everyday workflow">
 <img src="assets/card-year.webp" width="32.5%" alt="365 days of LeetCode, ongoing: one problem every day for a year">
 <a href="https://dpubuiltz.github.io"><img src="assets/card-land.webp" width="32.5%" alt="This website, live: a 3D particle portfolio"></a>
+<img src="assets/card-cards.webp" width="32.5%" alt="LeetCode coach, next up: brings back problems I struggled with just before I forget them">
 </p>
 
 ## Building next
@@ -36,7 +36,7 @@ I use Python, Claude Code, prompt engineering, the command line, JavaScript, MyS
 Seven projects on my list, easiest first. [See the whole plan](https://dpubuiltz.github.io/#plan).
 
 <p>
-<img src="assets/plan-chart.webp" width="32.5%" alt="Stock forecaster: predicts the day each item runs out">
+<img src="assets/plan-chart.webp" width="32.5%" alt="Stock forecaster: predicts the day a shop's items run out">
 <img src="assets/plan-digit.webp" width="32.5%" alt="Neural net from scratch: reads handwritten digits with no AI library">
 <img src="assets/plan-pages.webp" width="32.5%" alt="Ask my notes: answers from my lecture PDFs, with page numbers">
 <img src="assets/plan-code.webp" width="24%" alt="Code review buddy: points out the bug I missed before I commit">
