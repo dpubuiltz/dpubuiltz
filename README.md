@@ -7,7 +7,7 @@
 
 I'm a second-year CSE (AI & ML) student in Visakhapatnam. I learn by building.
 
-I use Python, Claude Code, prompt engineering, the command line, JavaScript, MySQL and Git.
+I use Python, Claude Code, prompt engineering, the command line, JavaScript,  Git.
 
 <p>
 <a href="https://dpubuiltz.github.io"><img src="assets/website.svg" height="42" alt="Website"></a>
